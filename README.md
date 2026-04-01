@@ -2,19 +2,16 @@
 
 一个围绕“Flutter 富文本如何导出为 HTML”写的完整示例。
 
+### 文章地址[]
+
+### 展示图
+![展示图](assets/images/rich_text_html_demo.gif)
+
 这个 demo 对应文章里的三条主线：
 
 - 原生展示：`RichText`、`TextSpan`、`SelectableText.rich`
 - 内容导出：把片段式富文本映射成 HTML
 - 再次渲染：把导出的 HTML 解析回 Flutter 可展示的 `InlineSpan`
-
-## 运行方式
-
-```bash
-cd rich_text_html_demo
-flutter pub get
-flutter run
-```
 
 ## 包含内容
 
